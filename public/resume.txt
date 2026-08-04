@@ -1,0 +1,33 @@
+Priti Shinde
+Full Stack Developer
+Email: pritishinde047@gmail.com
+Phone: +91 8999100919
+LinkedIn: https://www.linkedin.com/in/priti-shinde-756801356/
+
+Summary
+Motivated full stack developer with experience in modern web development and a strong foundation in the MERN stack. Skilled in building scalable, user-friendly applications and collaborating with teams to deliver polished digital products.
+
+Experience
+Web Development Intern | Softcrowd Technologies Pvt. Ltd., Nashik
+- Worked on web development projects using modern technologies.
+- Collaborated with team members to build scalable applications.
+- Improved application performance and usability.
+
+Projects
+- Secure Online Meeting App
+- Doctor Appointment System
+- Exam Proctoring System
+
+Skills
+Frontend: HTML5, CSS3, React.js
+Backend: Node.js, Express.js
+Programming: JavaScript, Python
+Database: MongoDB
+Core CS: OOP, Data Structures, DBMS, REST APIs
+Tools: Git, GitHub, VS Code
+Soft Skills: Problem Solving, Analytical Thinking, Team Collaboration, Communication, Time Management, Adaptability, Quick Learning
+
+Education
+B.Tech in Computer Science Engineering | Parul University | 2023 – Present
+Diploma in Information Technology | K.K. Wagh Polytechnic, Nashik
+SSC | Madhyamik Vidyalaya, Bhendali
